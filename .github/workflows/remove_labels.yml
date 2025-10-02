@@ -1,4 +1,3 @@
----
 
 name: Remove Labels
 on:
@@ -6,9 +5,9 @@ on:
     types: [created, edited]
 jobs:
   remove-labels:
-    if: ${{ github.actor != 'Tom Selander'
-        && github.actor != 'abr-egn' && github.actor != 'isabelatkinson'}}
-    runs-on: ubuntu-latest
+    if: ${{ github.actor != 'Tom Selander' && github.actor != 'abr-egn' && 
+      github.actor != 'isabelatkinson'}}
+    runs-on: puzl-ubuntu-latest
     steps:
       - name: initial labeling
         uses: andymckay/labeler@master
